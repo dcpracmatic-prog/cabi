@@ -9,7 +9,7 @@ description = "Detector de caos y mezcla para el billar de Sinaí: clasificació
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Arturo Salvador Balderas Hernández" }]
+authors = [{ name = "Arturo Salvador Balderas Hernández (DC PRACMATIC)" }]
 keywords = ["billiard", "sinai", "chaos", "mixing", "random matrix theory", "GUE", "zeta zeros"]
 classifiers = [
     "Development Status :: 3 - Alpha",
